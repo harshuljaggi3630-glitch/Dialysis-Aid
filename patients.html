@@ -1,1 +1,96 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DialysisAid | Patients</title><link rel="stylesheet" href="style.css"></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">✚</span> DialysisAid</a><nav><a href="index.html">Home</a><a class="active" href="patients.html">Patients</a><a href="treatment.html">Treatment & Donations</a></nav></header><main class="container"><section class="page-head"><span class="eyebrow">PATIENT DIRECTORY</span><h1>Patients needing support</h1><p>Review financial needs and choose a demo sponsorship package.</p></section><div class="directory-toolbar"><input id="patientSearch" type="search" placeholder="Search patient or centre…"><button class="btn primary" id="showAddPatient">＋ Add patient</button></div><section id="patientGrid" class="patient-grid"></section><section class="form-panel hidden" id="addPatientPanel"><div class="section-heading"><div><span class="eyebrow">NEW PROFILE</span><h2>Add a patient</h2></div><button class="btn ghost" id="cancelAdd">Cancel</button></div><form id="patientForm" class="form-grid"><label>Patient name<input name="name" required></label><label>Hospital / centre<input name="hospital" required></label><label>Family income per month ($)<input name="income" type="number" min="0" required></label><label>Medical expense per month ($)<input name="expense" type="number" min="0" required></label><label>Sessions needed<input name="needed" type="number" min="1" required></label><label>Donation target ($)<input name="target" type="number" min="1" required></label><button class="btn primary form-submit" type="submit">Add patient to directory</button></form></section><footer>Sample patient information · No real payments are processed</footer></main><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DialysisAid | Patients</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-icon">⚕</span>
+      DialysisAid
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="patients.html" aria-current="page">Patients</a>
+      <a href="treatment.html">Treatment &amp; Donations</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <span class="eyebrow">PATIENT DIRECTORY</span>
+      <h1>Patients needing support</h1>
+      <p>Review financial needs and choose a demo sponsorship package.</p>
+    </section>
+
+    <div class="directory-toolbar">
+      <input
+        id="patientSearch"
+        type="search"
+        placeholder="Search patient or centre…"
+      >
+      <button class="btn primary" id="showAddPatient" type="button">
+        + Add patient
+      </button>
+    </div>
+
+    <section id="patientGrid" class="patient-grid" aria-live="polite"></section>
+
+    <section class="form-panel hidden" id="addPatientPanel">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">NEW PROFILE</span>
+          <h2>Add a patient</h2>
+        </div>
+        <button class="btn ghost" id="cancelAdd" type="button">Cancel</button>
+      </div>
+
+      <form id="patientForm" class="form-grid">
+        <label>
+          Patient name
+          <input name="name" required>
+        </label>
+
+        <label>
+          Hospital / centre
+          <input name="hospital" required>
+        </label>
+
+        <label>
+          Family income per month ($)
+          <input name="income" type="number" min="0" required>
+        </label>
+
+        <label>
+          Medical expense per month ($)
+          <input name="expense" type="number" min="0" required>
+        </label>
+
+        <label>
+          Sessions needed
+          <input name="needed" type="number" min="1" required>
+        </label>
+
+        <label>
+          Donation target ($)
+          <input name="target" type="number" min="1" required>
+        </label>
+
+        <button class="btn primary form-submit" type="submit">
+          Add patient to directory
+        </button>
+      </form>
+    </section>
+
+    <footer>
+      Sample patient information • No real payments are processed
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
