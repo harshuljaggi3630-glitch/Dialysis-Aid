@@ -1,1 +1,129 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DialysisAid | Treatment & Donations</title><link rel="stylesheet" href="style.css"></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">✚</span> DialysisAid</a><nav><a href="index.html">Home</a><a href="patients.html">Patients</a><a class="active" href="treatment.html">Treatment & Donations</a></nav></header><main class="container"><section class="page-head"><span class="eyebrow">TREATMENT TRACKING</span><h1>Treatment & donation records</h1><p>Log a demo attendance status and review sponsorship activity.</p></section><section class="form-panel"><div class="section-heading"><div><h2>Attendance logger</h2><p>Record the treatment status for a patient.</p></div></div><form id="attendanceForm" class="form-grid"><label>Patient<select id="attendancePatient" name="patient" required></select></label><label>Status<select name="status" required><option>Completed</option><option>Verified</option><option>Scheduled</option><option>Missed</option></select></label><label>Date<input name="date" type="date" required></label><label>Notes (optional)<input name="notes" placeholder="Short note"></label><button class="btn primary form-submit" type="submit">Add attendance record</button></form></section><section class="section"><div class="section-heading"><div><h2>Attendance history</h2><p>Records stored in this browser.</p></div><button class="btn ghost" id="clearRecords">Clear records</button></div><div class="table-wrap"><table><thead><tr><th>Patient</th><th>Date</th><th>Status</th><th>Notes</th></tr></thead><tbody id="attendanceTable"></tbody></table></div></section><section class="section"><div class="section-heading"><div><h2>Sponsorship activity</h2><p>Demo sponsorships logged from the patient directory.</p></div></div><div class="table-wrap"><table><thead><tr><th>Patient</th><th>Package</th><th>Amount</th><th>Date</th></tr></thead><tbody id="donationTable"></tbody></table></div></section><footer>Attendance and sponsorship are demo records only; no hospital verification or payment integration.</footer></main><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DialysisAid | Treatment &amp; Donations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-icon">⚕</span>
+      DialysisAid
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="patients.html">Patients</a>
+      <a class="active" href="treatment.html" aria-current="page">
+        Treatment &amp; Donations
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <span class="eyebrow">TREATMENT TRACKING</span>
+      <h1>Treatment &amp; donation records</h1>
+      <p>Log a demo attendance status and review sponsorship activity.</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="section-heading">
+        <div>
+          <h2>Attendance logger</h2>
+          <p>Record the treatment status for a patient.</p>
+        </div>
+      </div>
+
+      <form id="attendanceForm" class="form-grid">
+        <label>
+          Patient
+          <select id="attendancePatient" name="patient" required></select>
+        </label>
+
+        <label>
+          Status
+          <select name="status" required>
+            <option>Completed</option>
+            <option>Verified</option>
+            <option>Scheduled</option>
+            <option>Missed</option>
+          </select>
+        </label>
+
+        <label>
+          Date
+          <input name="date" type="date" required>
+        </label>
+
+        <label>
+          Notes (optional)
+          <input name="notes" placeholder="Short note">
+        </label>
+
+        <button class="btn primary form-submit" type="submit">
+          Add attendance record
+        </button>
+      </form>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <h2>Attendance history</h2>
+          <p>Records stored in this browser.</p>
+        </div>
+        <button class="btn ghost" id="clearRecords" type="button">
+          Clear records
+        </button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Patient</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody id="attendanceTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <h2>Sponsorship activity</h2>
+          <p>Demo sponsorships logged from the patient directory.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Patient</th>
+              <th>Package</th>
+              <th>Amount</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="donationTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      Attendance and sponsorship are demo records only; no hospital verification
+      or payment integration is provided.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
